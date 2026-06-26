@@ -5,7 +5,7 @@ class operations:
     def __init__(self):
         self.con=connector.connect( host="localhost",
                                     user="root",
-                                    password="Vinay@1998",
+                                    password="pass. that you call your sql pass",
                                     database="pythontest")
         sql='create table if not exists accounts(accountno int primary key , name varchar(50) , email varchar(50), balance int)'
         cur=self.con.cursor()
